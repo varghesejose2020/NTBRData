@@ -1,0 +1,574 @@
+{
+ "updated": "2026-12-13",
+ "title": "Nehru Trophy Boat Race - Winners",
+ "note": "Chundan winners were compiled from a public list (Wikipedia) and are not yet cross-checked against the official records. Other categories are waiting for data.",
+ "categories": [
+  {
+   "id": "chundan",
+   "ml": "ചുണ്ടൻ",
+   "en": "Chundan (Snake boat)"
+  },
+  {
+   "id": "churulan",
+   "ml": "ചുരുളൻ",
+   "en": "Churulan"
+  },
+  {
+   "id": "vepp-a",
+   "ml": "വെപ്പ് A",
+   "en": "Vepp A grade"
+  },
+  {
+   "id": "vepp-b",
+   "ml": "വെപ്പ് B",
+   "en": "Vepp B grade"
+  },
+  {
+   "id": "iruttukuthi-a",
+   "ml": "ഇരുട്ടുകുത്തി A",
+   "en": "Iruttukuthi A grade"
+  },
+  {
+   "id": "iruttukuthi-b",
+   "ml": "ഇരുട്ടുകുത്തി B",
+   "en": "Iruttukuthi B grade"
+  },
+  {
+   "id": "iruttukuthi-c",
+   "ml": "ഇരുട്ടുകുത്തി C",
+   "en": "Iruttukuthi C grade"
+  },
+  {
+   "id": "thekkanodi-kett",
+   "ml": "തെക്കനോടി കെട്ട്",
+   "en": "Thekkanodi (Kett)"
+  },
+  {
+   "id": "thekkanodi-thara",
+   "ml": "തെക്കനോടി തറ",
+   "en": "Thekkanodi (Thara)"
+  }
+ ],
+ "notHeld": {
+  "2020": "Not held (Covid-19)",
+  "2021": "Not held (Covid-19)",
+  "1981": "No winner recorded in the source list"
+ },
+ "aliases": {
+  "kavaalam": "kavalam",
+  "paarthasarathi": "parthasarathi",
+  "chambakulam": "champakulam",
+  "payippadan": "payippad",
+  "nepoleon": "napoleon"
+ },
+ "entries": [
+  {
+   "year": 1952,
+   "cat": "chundan",
+   "boat": "Nadubhagam Chundan",
+   "club": "Nadubhagam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1954,
+   "cat": "chundan",
+   "boat": "Kavalam Chundan",
+   "club": "Kavalam team",
+   "verified": false
+  },
+  {
+   "year": 1955,
+   "cat": "chundan",
+   "boat": "Paarthasarathi Chundan",
+   "club": "Nedumudi NSS Karayogam",
+   "verified": false
+  },
+  {
+   "year": 1956,
+   "cat": "chundan",
+   "boat": "Kavaalam Chundan",
+   "club": "Kavalam team",
+   "verified": false
+  },
+  {
+   "year": 1957,
+   "cat": "chundan",
+   "boat": "Nepoleon Chundan",
+   "club": "Ponga Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1958,
+   "cat": "chundan",
+   "boat": "Nepoleon Chundan",
+   "club": "Ponga Boat Club",
+   "verified": false,
+   "note": "The source lists two winners for this year; please verify."
+  },
+  {
+   "year": 1958,
+   "cat": "chundan",
+   "boat": "Kavalam Chundan",
+   "club": "Kavalam Boat Club",
+   "verified": false,
+   "note": "The source lists two winners for this year; please verify."
+  },
+  {
+   "year": 1959,
+   "cat": "chundan",
+   "boat": "Nepoleon Chundan",
+   "club": "Ponga Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1960,
+   "cat": "chundan",
+   "boat": "Kavalam Chundan",
+   "club": "Kavalam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1961,
+   "cat": "chundan",
+   "boat": "Nepoleon Chundan",
+   "club": "Ponga Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1962,
+   "cat": "chundan",
+   "boat": "Kavaalam Chundan",
+   "club": "Kavalam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1963,
+   "cat": "chundan",
+   "boat": "Kainakary Chundan",
+   "club": "U.B.C Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1964,
+   "cat": "chundan",
+   "boat": "St. George Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1965,
+   "cat": "chundan",
+   "boat": "Parthasarathi Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1966,
+   "cat": "chundan",
+   "boat": "Pulinkunnu Chundan",
+   "club": "Pulinkunnu Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1967,
+   "cat": "chundan",
+   "boat": "Pulinkunnu Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1968,
+   "cat": "chundan",
+   "boat": "Parthasarathi Chundan",
+   "club": "U.B.C Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1969,
+   "cat": "chundan",
+   "boat": "Pulinkunnu Chundan",
+   "club": "Pulinkunnu Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1970,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "U.B.C Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1971,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "Kumarakam Boat Club",
+   "verified": false,
+   "note": "The source lists two winners for this year; please verify."
+  },
+  {
+   "year": 1971,
+   "cat": "chundan",
+   "boat": "Pulinkunnu Chundan",
+   "club": "Champakulam Boat Club",
+   "verified": false,
+   "note": "The source lists two winners for this year; please verify."
+  },
+  {
+   "year": 1972,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "Kumarakam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1973,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1974,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Friends Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1975,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1976,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1977,
+   "cat": "chundan",
+   "boat": "Jawahar Thayankari Chundan",
+   "club": "Thayankari Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1978,
+   "cat": "chundan",
+   "boat": "Jawahar Thayankari Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1979,
+   "cat": "chundan",
+   "boat": "Aayaparambu Valiya Diwanji Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1980,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Pullangady Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1982,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Kumarakam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1983,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1984,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1985,
+   "cat": "chundan",
+   "boat": "Jawahar Thayankari Chundan",
+   "club": "Friends Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1986,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Village Boat Club, Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1987,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1988,
+   "cat": "chundan",
+   "boat": "Vellamkulangara Chundan",
+   "club": "Pallathuruthi Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1989,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1990,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1991,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1992,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "Sreelakshmana Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1993,
+   "cat": "chundan",
+   "boat": "Kallooparamban Chundan",
+   "club": "UBC Kainakary",
+   "verified": false
+  },
+  {
+   "year": 1994,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "Jet Airways",
+   "verified": false
+  },
+  {
+   "year": 1995,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "Alappuzha Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1996,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 1997,
+   "cat": "chundan",
+   "boat": "Alappat Chundan",
+   "club": "Navajeevan club",
+   "verified": false
+  },
+  {
+   "year": 1998,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "Pallathuruthi Boat Club",
+   "verified": false
+  },
+  {
+   "year": 1999,
+   "cat": "chundan",
+   "boat": "Alappat Chundan",
+   "club": "Kumarakam Town Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2000,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Alappuzha Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2001,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Friends Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2002,
+   "cat": "chundan",
+   "boat": "Vellamkulangara Chundan",
+   "club": "Kumarakam Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2003,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Navajeevan Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2004,
+   "cat": "chundan",
+   "boat": "Cheruthana Chundan",
+   "club": "Kumarakam Town Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2005,
+   "cat": "chundan",
+   "boat": "Payippad Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2006,
+   "cat": "chundan",
+   "boat": "Payippad Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2007,
+   "cat": "chundan",
+   "boat": "Payippad Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2008,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Kollam Jesus Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2009,
+   "cat": "chundan",
+   "boat": "Champakulam Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2010,
+   "cat": "chundan",
+   "boat": "Jawahar Thayankari Chundan",
+   "club": "Kumarakam Town Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2011,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "Freedom Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2012,
+   "cat": "chundan",
+   "boat": "Sri Ganesh Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2013,
+   "cat": "chundan",
+   "boat": "Sri Ganesh Chundan",
+   "club": "Harippadu Star Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2014,
+   "cat": "chundan",
+   "boat": "Chambakulam Chundan",
+   "club": "United Boat Club Kainakary",
+   "verified": false
+  },
+  {
+   "year": 2015,
+   "cat": "chundan",
+   "boat": "Jawahar Thayankari Chundan",
+   "club": "Kumarakam Vembanad Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2016,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2017,
+   "cat": "chundan",
+   "boat": "Gabriel Chundan",
+   "club": "Thuruthippuram Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2018,
+   "cat": "chundan",
+   "boat": "Payippadan Chundan",
+   "club": "Pallathuruthi Boat Club",
+   "verified": false
+  },
+  {
+   "year": 2019,
+   "cat": "chundan",
+   "boat": "Nadubhagam Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2023,
+   "cat": "chundan",
+   "boat": "Veeyapuram Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2024,
+   "cat": "chundan",
+   "boat": "Karichal Chundan",
+   "club": "",
+   "verified": false
+  },
+  {
+   "year": 2025,
+   "cat": "chundan",
+   "boat": "Veeyapuram Chundan",
+   "club": "Village Boat Club, Kainakary",
+   "verified": false
+  },
+  {
+   "year": 2026,
+   "cat": "chundan",
+   "boat": "Aroma-1 Chundan",
+   "club": "Aroma Boat Club",
+   "verified": false
+  }
+ ]
+}
