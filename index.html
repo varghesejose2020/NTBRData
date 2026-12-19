@@ -87,6 +87,27 @@ td b{font-family:'Noto Serif Malayalam',serif}
 .hl .stat{border-left:4px solid var(--gold)}
 .hl .stat small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
 .nh td{color:var(--muted);font-style:italic}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scroll-snap-type:x proximity}
+.chip{flex:0 0 auto;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:5px 13px;border-radius:999px;font:600 13px inherit;cursor:pointer;white-space:nowrap}
+.chip small{color:var(--muted);margin-left:5px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--gold-soft);border-color:var(--gold);color:var(--ink)}
+.count{color:var(--muted);font-size:13.5px;margin:2px 2px 8px}
+.top .wrap{padding-block:8px}
+.hero{padding:30px 0 6px}
+.tabs{position:sticky;top:53px;z-index:4;background:var(--bg);padding:10px 0 8px;margin-top:6px}
+.stat{box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.card{box-shadow:0 8px 24px -16px rgba(60,35,10,.35)}
+th{position:sticky;top:0;background:var(--paper)}
+.bl{text-align:left;color:inherit;color:inherit;text-decoration:none;border-bottom:1px dotted var(--gold);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;font:inherit;padding:0}
+@media (max-width:640px){
+ .lt thead{display:none}.lt,.lt tbody{display:block}
+ .lt tr{display:grid;grid-template-columns:62px 1fr;gap:0 10px;padding:12px 16px;border-bottom:1px solid var(--line)}
+ .lt tr:last-child{border-bottom:0}.lt td{border:0;padding:0}
+ .lt td.y{grid-row:1/4;font-size:19px}.lt td:nth-child(3),.lt td:nth-child(4){font-size:13.5px;color:var(--muted)}
+ .lt tr.nh td{grid-column:2}
+ .tabs{top:49px}
+}
 </style>
 </head>
 <body>
@@ -125,7 +146,7 @@ const T={
   decT:'ദശാബ്ദം തിരിച്ച്',decS:'ഓരോ ദശാബ്ദത്തിലെയും ആധിപത്യം',dec:'ദശാബ്ദം',editions:'മത്സരങ്ങൾ',leader:'മുന്നിൽ',diff:'വള്ളങ്ങൾ',
   strT:'തുടർച്ചയായ വിജയങ്ങൾ',strS:'തുടർച്ചയായ മത്സരങ്ങളിൽ ഒരേ വള്ളം ജയിച്ചവ',straight:'തുടർച്ച',span:'കാലയളവ്',
   firstT:'ആദ്യ കിരീടം',firstS:'ഓരോ വള്ളത്തിന്റെയും ആദ്യ നെഹ്‌റു ട്രോഫി വിജയം',since:'ആദ്യ വിജയം',last:'അവസാന വിജയം',
-  joint:'സംയുക്ത വിജയികൾ',nomatch:'തിരച്ചിലിന് പൊരുത്തമില്ല.',noyet:'ഈ വിഭാഗത്തിലെ വിജയികളുടെ പട്ടിക ഇതുവരെ ചേർത്തിട്ടില്ല.',
+  joint:'സംയുക്ത വിജയികൾ',allB:'എല്ലാ വള്ളങ്ങളും',shown:'വിജയങ്ങൾ കാണിക്കുന്നു',nomatch:'തിരച്ചിലിന് പൊരുത്തമില്ല.',noyet:'ഈ വിഭാഗത്തിലെ വിജയികളുടെ പട്ടിക ഇതുവരെ ചേർത്തിട്ടില്ല.',
   foot:'ഡാറ്റ: ഔദ്യോഗിക നെഹ്‌റു ട്രോഫി വിജയി പട്ടിക (nehrutrophy.nic.in).',upd:'പുതുക്കിയത്',err:'winners.json ലോഡ് ചെയ്യാനായില്ല',all:'ഇപ്പോഴും'},
  en:{brand:'Nehru Trophy Boat Race',eyebrow:'Punnamada Lake · Alappuzha',title:'Nehru Trophy Winners',
   sub:'Year-wise winners and analysis across chundan, churulan, vepp, iruttukuthi and thekkanodi categories.',
@@ -137,9 +158,9 @@ const T={
   decT:'By decade',decS:'Who dominated each decade',dec:'Decade',editions:'Races',leader:'Leader',diff:'Boats',
   strT:'Winning streaks',strS:'Same boat winning consecutive races',straight:'Streak',span:'Period',
   firstT:'First titles',firstS:'Each boat’s first Nehru Trophy win',since:'First win',last:'Latest win',
-  joint:'Joint winners',nomatch:'No winners match your search.',noyet:'The winners list for this category has not been added yet.',
+  joint:'Joint winners',allB:'All boats',shown:'titles shown',nomatch:'No winners match your search.',noyet:'The winners list for this category has not been added yet.',
   foot:'Data: official Nehru Trophy winners list (nehrutrophy.nic.in).',upd:'Updated',err:'Could not load winners.json',all:'to date'}};
-let D={categories:[],entries:[],notHeld:{}},cat='chundan',lang='ml',view='list',so='new',q='';
+let D={categories:[],entries:[],notHeld:{}},cat='chundan',lang='ml',view='list',so='new',q='',bf='';
 try{lang=localStorage.getItem('nt-lang')||'ml'}catch(e){}
 const t=k=>T[lang][k];
 const L=(o,k)=>(lang==='ml'&&o[k+'_ml'])||o[k]||'';
@@ -167,27 +188,26 @@ const tbl=(cols,rows)=>`<div class="tw"><table><thead><tr>${cols.map(c=>`<th cla
 const yl=a=>a.join(', ');
 function listView(all){
   const so=$('#sort')?$('#sort').value:'new';
-  const hit=all.filter(e=>!q||[e.year,e.boat,e.boat_ml,e.club,e.club_ml,e.captain].join(' ').toLowerCase().includes(q));
+  const hit=all.filter(e=>(!bf||bKey(e)===bf)&&(!q||[e.year,e.boat,e.boat_ml,e.club,e.club_ml,e.captain].join(' ').toLowerCase().includes(q)));
   const yrs=all.map(e=>e.year),mn=Math.min(...yrs),mx=Math.max(...yrs),have=new Set(yrs);
   const nhm=lang==='ml'?(D.notHeld_ml||D.notHeld):D.notHeld;
-  const rows=hit.map(e=>({y:e.year,h:`<tr><td class="y">${e.year}</td><td><b>${esc(L(e,'boat'))}</b>${e.note==='shared'?`<span class="pill">${t('joint')}</span>`:''}</td><td>${esc(L(e,'club'))}</td><td>${esc(e.captain||'')}</td></tr>`}));
-  if(!q)Object.entries(nhm).filter(([y])=>+y>=mn&&+y<=mx&&!have.has(+y)).forEach(([y,x])=>rows.push({y:+y,h:`<tr class="nh"><td class="y">${y}</td><td colspan="3">${esc(x)}</td></tr>`}));
+  const rows=hit.map(e=>({y:e.year,h:`<tr><td class="y">${e.year}</td><td><button type="button" class="bl" data-b="${esc(bKey(e))}"><b>${esc(L(e,'boat'))}</b></button>${e.note==='shared'?`<span class="pill">${t('joint')}</span>`:''}</td><td>${esc(L(e,'club'))}</td><td>${esc(e.captain||'')}</td></tr>`}));
+  if(!q&&!bf)Object.entries(nhm).filter(([y])=>+y>=mn&&+y<=mx&&!have.has(+y)).forEach(([y,x])=>rows.push({y:+y,h:`<tr class="nh"><td class="y">${y}</td><td colspan="3">${esc(x)}</td></tr>`}));
   rows.sort((a,b)=>so==='old'?a.y-b.y:b.y-a.y);
+  const top=group(all,bKey,e=>strip(L(e,'boat'))).slice(0,8),keyOf=new Map(all.map(e=>[strip(L(e,'boat')),bKey(e)]));
+  const chips=`<div class="chips"><button type="button" class="chip" data-b="" aria-pressed="${!bf}">${t('allB')}</button>${top.map(g=>{const k=keyOf.get(g.label);return `<button type="button" class="chip" data-b="${esc(k)}" aria-pressed="${bf===k}">${esc(g.label)}<small>${g.years.length}</small></button>`}).join('')}</div>`;
   return `<div class="tools"><input id="q" type="search" placeholder="${esc(t('search'))}" value="${esc(q)}"><select id="sort"><option value="new"${so==='new'?' selected':''}>${t('new')}</option><option value="old"${so==='old'?' selected':''}>${t('old')}</option></select></div>
-  <div class="card">${rows.length?tbl([[t('year')],[t('boat')],[t('club')],[t('captain')]],rows.map(r=>r.h)):`<div class="empty">${t('nomatch')}</div>`}</div>`}
+  ${chips}<div class="count">${hit.length} ${t('shown')}</div><div class="card lt">${rows.length?tbl([[t('year')],[t('boat')],[t('club')],[t('captain')]],rows.map(r=>r.h)):`<div class="empty">${t('nomatch')}</div>`}</div>`}
 function secHead(a,b){return `<div class="ph"><h2>${a}</h2><p>${b}</p></div>`}
 function analysis(all){
+  const km=new Map(all.map(e=>[strip(L(e,'boat')),bKey(e)]));const boatKeyOf=g=>km.get(g.label)||'';
   const boats=group(all,bKey,e=>strip(L(e,'boat')),e=>'');
   const clubs=group(all,cKey,e=>L(e,'club').split(',')[0]);
   const caps=group(all,pKey,e=>e.captain);
   const T8=(g,n)=>g.slice(0,n);
-  const rowsB=T8(boats,10).map((g,i)=>`<tr><td class="n">${i+1}</td><td><b>${esc(g.label)}</b><span class="sm">${yl(g.years)}</span></td><td class="n"><b>${g.years.length}</b></td></tr>`);
+  const rowsB=T8(boats,10).map((g,i)=>`<tr><td class="n">${i+1}</td><td><button type="button" class="bl" data-b="${esc(boatKeyOf(g))}"><b>${esc(g.label)}</b></button><span class="sm">${yl(g.years)}</span></td><td class="n"><b>${g.years.length}</b></td></tr>`);
   const rowsC=T8(clubs,10).map((g,i)=>`<tr><td class="n">${i+1}</td><td><b>${esc(g.label)}</b><span class="sm">${[...g.boats].join(' · ')}</span></td><td class="n"><b>${g.years.length}</b></td></tr>`);
   const rowsP=T8(caps.filter(g=>g.years.length>1),10).map((g,i)=>`<tr><td class="n">${i+1}</td><td><b>${esc(g.label)}</b><span class="sm">${g.years[0]}–${g.years[g.years.length-1]}</span></td><td class="n"><b>${g.years.length}</b></td></tr>`);
-  /* decades */
-  const dm=new Map();all.forEach(e=>{const d=Math.floor(e.year/10)*10;(dm.get(d)||dm.set(d,[]).get(d)).push(e)});
-  const rowsD=[...dm.entries()].sort((a,b)=>b[0]-a[0]).map(([d,l])=>{const g=group(l,bKey,e=>strip(L(e,'boat')))[0];const n=new Set(l.map(bKey)).size;
-    return `<tr><td class="y">${d}s</td><td class="n">${new Set(l.map(e=>e.year)).size}</td><td><b>${esc(g.label)}</b> <span class="pill">${g.years.length}</span></td><td class="n">${n}</td></tr>`});
   /* streaks: consecutive held races won by the same boat */
   const ys=[...new Set(all.map(e=>e.year))].sort((a,b)=>a-b),by=new Map();all.forEach(e=>{(by.get(e.year)||by.set(e.year,[]).get(e.year)).push(bKey(e))});
   const lab={};all.forEach(e=>lab[bKey(e)]=strip(L(e,'boat')));
@@ -208,7 +228,6 @@ function analysis(all){
   return `<div class="grid2">
    <section>${secHead(t('boatsT'),t('boatsS'))}<div class="card">${tbl([[t('rank'),'n'],[t('boat')],[t('wins'),'n']],rowsB)}</div></section>
    <section>${secHead(t('clubsT'),t('clubsS'))}<div class="card">${tbl([[t('rank'),'n'],[t('club')],[t('wins'),'n']],rowsC)}</div></section>
-   <section>${secHead(t('decT'),t('decS'))}<div class="card">${tbl([[t('dec')],[t('editions'),'n'],[t('leader')],[t('diff'),'n']],rowsD)}</div></section>
    <section>${secHead(t('strT'),t('strS'))}<div class="card">${rowsS.length?tbl([[t('boat')],[t('straight'),'n'],[t('span'),'n']],rowsS):'<div class="empty">–</div>'}</div></section>
    ${rowsP.length?`<section>${secHead(t('capsT'),t('capsS'))}<div class="card">${tbl([[t('rank'),'n'],[t('captain')],[t('wins'),'n']],rowsP)}</div></section>`:''}
    <section>${secHead(t('firstT'),t('firstS'))}<div class="card">${tbl([[t('since')],[t('boat')],[t('last'),'n'],[t('wins'),'n']],rowsF)}</div></section>
@@ -227,9 +246,10 @@ function render(){
   const qi=$('#q');qi.oninput=()=>{q=qi.value.trim().toLowerCase();clearTimeout(window._t);window._t=setTimeout(()=>{const p=qi.selectionStart;render();const n=$('#q');n.focus();n.setSelectionRange(p,p)},150)};
   $('#sort').onchange=e=>{so=e.target.value;render()};
 }
-document.addEventListener('click',e=>{const l=e.target.closest('[data-l]');if(l){setLang(l.dataset.l);return}
+document.addEventListener('click',e=>{const bb=e.target.closest('[data-b]');if(bb){bf=bf===bb.dataset.b?'':bb.dataset.b;view='list';document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));render();return}
+const l=e.target.closest('[data-l]');if(l){setLang(l.dataset.l);return}
   const v=e.target.closest('#seg [data-v]');if(v){view=v.dataset.v;document.querySelectorAll('#seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===view));render();return}
-  const b=e.target.closest('.tab');if(b){cat=b.dataset.cat;history.replaceState(null,'','#'+cat);q='';render();document.querySelector('.tab[aria-selected=true]')?.scrollIntoView({inline:'center',block:'nearest'})}});
+  const b=e.target.closest('.tab');if(b){cat=b.dataset.cat;history.replaceState(null,'','#'+cat);q='';bf='';render();document.querySelector('.tab[aria-selected=true]')?.scrollIntoView({inline:'center',block:'nearest'})}});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(D.categories.some(c=>c.id===h)){cat=h;render()}});
 setLang(lang);
 fetch('winners.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;const h=location.hash.slice(1);if(D.categories.some(c=>c.id===h))cat=h;setLang(lang)})
