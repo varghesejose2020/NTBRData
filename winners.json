@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-19",
  "title": "Nehru Trophy Boat Race - Winners",
- "note": "Chundan winners were compiled from a public list (Wikipedia) and are not yet cross-checked against the official records. Other categories are waiting for data.",
+ "note": "Chundan winners 1952–2023 are taken from the winners table at nehrutrophy.com (a Nehru Trophy information site; 1991 and 2011 are not in that table). 1991, 2011 and 2024–2026 are from public lists (Wikipedia/news) and marked 'to verify'. Malayalam names are transliterations. Other categories are waiting for data.",
  "categories": [
   {
    "id": "chundan",
@@ -52,523 +52,814 @@
  "notHeld": {
   "2020": "Not held (Covid-19)",
   "2021": "Not held (Covid-19)",
-  "1981": "No winner recorded in the source list"
+  "1953": "No record in the source",
+  "1981": "Winners not declared"
  },
- "aliases": {
-  "kavaalam": "kavalam",
-  "paarthasarathi": "parthasarathi",
-  "chambakulam": "champakulam",
-  "payippadan": "payippad",
-  "nepoleon": "napoleon"
- },
+ "aliases": {},
  "entries": [
   {
    "year": 1952,
    "cat": "chundan",
-   "boat": "Nadubhagam Chundan",
-   "club": "Nadubhagam Boat Club",
-   "verified": false
+   "boat": "Nadubhagom Chundan",
+   "club": "Nadubhagom Boat Club",
+   "captain": "Chacko Mappila Mathu Mappila, Payyanad",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നടുഭാഗം ചുണ്ടൻ",
+   "club_ml": "നടുഭാഗം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1954,
    "cat": "chundan",
    "boat": "Kavalam Chundan",
-   "club": "Kavalam team",
-   "verified": false
+   "club": "Kavalam Team",
+   "captain": "Thomman Joseph, Kochupurackal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാവാലം ചുണ്ടൻ",
+   "club_ml": "കാവാലം ടീം"
   },
   {
    "year": 1955,
    "cat": "chundan",
-   "boat": "Paarthasarathi Chundan",
-   "club": "Nedumudi NSS Karayogam",
-   "verified": false
+   "boat": "Parthasarathi Chundan",
+   "club": "N.S.S. Karayogam, Nedumudy",
+   "captain": "K.G. Raghavan Nair",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പാർത്ഥസാരഥി ചുണ്ടൻ",
+   "club_ml": "എൻ.എസ്.എസ്. കരയോഗം, നെടുമുടി"
   },
   {
    "year": 1956,
    "cat": "chundan",
-   "boat": "Kavaalam Chundan",
-   "club": "Kavalam team",
-   "verified": false
+   "boat": "Kavalam Chundan",
+   "club": "Kavalam Team",
+   "captain": "Thomman Joseph, Kochupurackal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാവാലം ചുണ്ടൻ",
+   "club_ml": "കാവാലം ടീം"
   },
   {
    "year": 1957,
    "cat": "chundan",
-   "boat": "Nepoleon Chundan",
+   "boat": "Napoleon Chundan",
    "club": "Ponga Boat Club",
-   "verified": false
-  },
-  {
-   "year": 1958,
-   "cat": "chundan",
-   "boat": "Nepoleon Chundan",
-   "club": "Ponga Boat Club",
-   "verified": false,
-   "note": "The source lists two winners for this year; please verify."
+   "captain": "Cherian Joseph (Pooppally Kuttappan)",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നെപ്പോളിയൻ ചുണ്ടൻ",
+   "club_ml": "പൊങ്ങ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1958,
    "cat": "chundan",
    "boat": "Kavalam Chundan",
    "club": "Kavalam Boat Club",
-   "verified": false,
-   "note": "The source lists two winners for this year; please verify."
+   "captain": "T.J. Jobe (Iyyochan) Thattasseril",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാവാലം ചുണ്ടൻ",
+   "club_ml": "കാവാലം ബോട്ട് ക്ലബ്"
+  },
+  {
+   "year": 1958,
+   "cat": "chundan",
+   "boat": "Napoleon Chundan",
+   "club": "Ponga Boat Club",
+   "captain": "Cherian Joseph (Pooppally Kuttappan)",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നെപ്പോളിയൻ ചുണ്ടൻ",
+   "club_ml": "പൊങ്ങ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1959,
    "cat": "chundan",
-   "boat": "Nepoleon Chundan",
+   "boat": "Napoleon Chundan",
    "club": "Ponga Boat Club",
-   "verified": false
+   "captain": "Cherian Joseph (Pooppally Kuttappan)",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നെപ്പോളിയൻ ചുണ്ടൻ",
+   "club_ml": "പൊങ്ങ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1960,
    "cat": "chundan",
    "boat": "Kavalam Chundan",
    "club": "Kavalam Boat Club",
-   "verified": false
+   "captain": "Mathachan Pallivathuckal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാവാലം ചുണ്ടൻ",
+   "club_ml": "കാവാലം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1961,
    "cat": "chundan",
-   "boat": "Nepoleon Chundan",
+   "boat": "Napoleon Chundan",
    "club": "Ponga Boat Club",
-   "verified": false
+   "captain": "Cherian Joseph (Pooppally Kuttappan)",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നെപ്പോളിയൻ ചുണ്ടൻ",
+   "club_ml": "പൊങ്ങ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1962,
    "cat": "chundan",
-   "boat": "Kavaalam Chundan",
+   "boat": "Kavalam Chundan",
    "club": "Kavalam Boat Club",
-   "verified": false
+   "captain": "T.J. Jobe (Iyyochan) Thattasseril",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാവാലം ചുണ്ടൻ",
+   "club_ml": "കാവാലം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1963,
    "cat": "chundan",
-   "boat": "Kainakary Chundan",
-   "club": "U.B.C Kainakary",
-   "verified": false
+   "boat": "Geevarghese Chundan",
+   "club": "United Boat Club, Kainakary",
+   "captain": "P.K. Thankappan, Puthen Pura",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ഗീവർഗീസ് ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1964,
    "cat": "chundan",
    "boat": "St. George Chundan",
-   "club": "",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "P.K. Thankappan, Puthen Pura",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "സെന്റ് ജോർജ് ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1965,
    "cat": "chundan",
    "boat": "Parthasarathi Chundan",
-   "club": "",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "P.K. Thankappan, Puthen Pura",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പാർത്ഥസാരഥി ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1966,
    "cat": "chundan",
-   "boat": "Pulinkunnu Chundan",
-   "club": "Pulinkunnu Boat Club",
-   "verified": false
+   "boat": "Pulincunnu Chundan",
+   "club": "Pulincunnu Boat Club",
+   "captain": "Thommichan Paruthikkal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പുളിങ്കുന്ന് ചുണ്ടൻ",
+   "club_ml": "പുളിങ്കുന്ന് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1967,
    "cat": "chundan",
-   "boat": "Pulinkunnu Chundan",
-   "club": "",
-   "verified": false
+   "boat": "Pulincunnu Chundan",
+   "club": "Pulincunnu Boat Club",
+   "captain": "Thommichan Paruthikkal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പുളിങ്കുന്ന് ചുണ്ടൻ",
+   "club_ml": "പുളിങ്കുന്ന് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1968,
    "cat": "chundan",
    "boat": "Parthasarathi Chundan",
-   "club": "U.B.C Kainakary",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "P.K. Thankappan, Puthen Pura",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പാർത്ഥസാരഥി ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1969,
    "cat": "chundan",
-   "boat": "Pulinkunnu Chundan",
-   "club": "Pulinkunnu Boat Club",
-   "verified": false
+   "boat": "Pulincunnu Chundan",
+   "club": "Pulincunnu Boat Club",
+   "captain": "C.C. Chacko, Chirayil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പുളിങ്കുന്ന് ചുണ്ടൻ",
+   "club_ml": "പുളിങ്കുന്ന് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1970,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "U.B.C Kainakary",
-   "verified": false
+   "boat": "Kalloparamban Chundan",
+   "club": "United Boat Club, Kainakary",
+   "captain": "Antony Varghese, Valiyaveettil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കല്ലൂപ്പറമ്പൻ ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1971,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "Kumarakam Boat Club",
-   "verified": false,
-   "note": "The source lists two winners for this year; please verify."
+   "boat": "Kalloparamban Chundan",
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കല്ലൂപ്പറമ്പൻ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1971,
    "cat": "chundan",
-   "boat": "Pulinkunnu Chundan",
-   "club": "Champakulam Boat Club",
-   "verified": false,
-   "note": "The source lists two winners for this year; please verify."
+   "boat": "Pulincunnu Chundan",
+   "club": "Pulincunnu Boat Club",
+   "captain": "Chackamma Kannottuthara",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പുളിങ്കുന്ന് ചുണ്ടൻ",
+   "club_ml": "പുളിങ്കുന്ന് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1972,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "Kumarakam Boat Club",
-   "verified": false
+   "boat": "Kalloparamban Chundan",
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കല്ലൂപ്പറമ്പൻ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1973,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "",
-   "verified": false
+   "boat": "Kalloparamban Chundan",
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കല്ലൂപ്പറമ്പൻ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1974,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Friends Boat Club",
-   "verified": false
+   "club": "Friends Boat Club, Chennamkari & Venattukad",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ഫ്രണ്ട്സ് ബോട്ട് ക്ലബ്, ചെന്നങ്കരി & വെണ്ണാട്ടുകാട്"
   },
   {
    "year": 1975,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "",
-   "verified": false
+   "club": "Friends Boat Club, Chennamkari & Venattukad",
+   "captain": "P.C. Joseph, Pathilchira",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ഫ്രണ്ട്സ് ബോട്ട് ക്ലബ്, ചെന്നങ്കരി & വെണ്ണാട്ടുകാട്"
   },
   {
    "year": 1976,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "UBC Kainakary",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "P.K. Thankappan, Puthen Pura",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1977,
    "cat": "chundan",
    "boat": "Jawahar Thayankari Chundan",
    "club": "Thayankari Boat Club",
-   "verified": false
+   "captain": "K.S. Varghese, Kollamparambil, Kavalackal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ജവഹർ തായങ്കരി ചുണ്ടൻ",
+   "club_ml": "തായങ്കരി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1978,
    "cat": "chundan",
    "boat": "Jawahar Thayankari Chundan",
-   "club": "",
-   "verified": false
+   "club": "Thayankari Boat Club",
+   "captain": "K.S. Varghese, Kollamparambil, Kavalackal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ജവഹർ തായങ്കരി ചുണ്ടൻ",
+   "club_ml": "തായങ്കരി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1979,
    "cat": "chundan",
-   "boat": "Aayaparambu Valiya Diwanji Chundan",
-   "club": "UBC Kainakary",
-   "verified": false
+   "boat": "Ayaparambu Valiya Chundan",
+   "club": "Divanji United Boat Club, Kainakary",
+   "captain": "Raviprakash Muttel",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ആയാപറമ്പ് വലിയ ദിവാൻജി ചുണ്ടൻ",
+   "club_ml": "ദിവാൻജി യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1980,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Pullangady Boat Club",
-   "verified": false
+   "club": "Pullengadi Boat Club",
+   "captain": "Ramachandran",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "പുള്ളെങ്ങാടി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1982,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Kumarakam Boat Club",
-   "verified": false
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1983,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "",
-   "verified": false
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1984,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "",
-   "verified": false
+   "club": "Kumarakom Boat Club",
+   "captain": "Nellanickal Pappachan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1985,
    "cat": "chundan",
    "boat": "Jawahar Thayankari Chundan",
-   "club": "Friends Boat Club",
-   "verified": false
+   "club": "Friends Boat Club, Chennamkari & Venattukad",
+   "captain": "P.C. Joseph, Pathilchira",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ജവഹർ തായങ്കരി ചുണ്ടൻ",
+   "club_ml": "ഫ്രണ്ട്സ് ബോട്ട് ക്ലബ്, ചെന്നങ്കരി & വെണ്ണാട്ടുകാട്"
   },
   {
    "year": 1986,
    "cat": "chundan",
    "boat": "Karichal Chundan",
    "club": "Village Boat Club, Kainakary",
-   "verified": false
+   "captain": "Sunny Ackarakalam",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "വില്ലേജ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1987,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "",
-   "verified": false
+   "club": "Village Boat Club, Kainakary",
+   "captain": "Sunny Ackarakalam",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "വില്ലേജ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1988,
    "cat": "chundan",
    "boat": "Vellamkulangara Chundan",
-   "club": "Pallathuruthi Boat Club",
-   "verified": false
+   "club": "Pallathuruthy Boat Club",
+   "captain": "T.P. Rajbhavan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "വെള്ളംകുളങ്ങര ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1989,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "UBC Kainakary",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "A.K. Lalasan, Alumparambu",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1990,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "UBC Kainakary",
-   "verified": false
+   "club": "United Boat Club, Kainakary",
+   "captain": "A.K. Lalasan, Alumparambu",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1991,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
    "club": "UBC Kainakary",
-   "verified": false
+   "verified": false,
+   "src": "Wikipedia",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1992,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "Sreelakshmana Boat Club",
-   "verified": false
+   "boat": "Champakulam Chundan",
+   "club": "United Boat Club, Kainakary",
+   "captain": "A.K. Lalasan, Alumparambu",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1993,
    "cat": "chundan",
-   "boat": "Kallooparamban Chundan",
-   "club": "UBC Kainakary",
-   "verified": false
+   "boat": "Kalloparamban Chundan",
+   "club": "United Boat Club, Kainakary",
+   "captain": "C.V. Vijayan, Mampalathu Chira",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കല്ലൂപ്പറമ്പൻ ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 1994,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "Jet Airways",
-   "verified": false
+   "club": "Jet Airways Boat Club, Cochin",
+   "captain": "Antony Ackarakalam",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "ജെറ്റ് എയർവേയ്സ് ബോട്ട് ക്ലബ്, കൊച്ചി"
   },
   {
    "year": 1995,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "Alappuzha Boat Club",
-   "verified": false
+   "club": "Alappuzha Town Boat Club",
+   "captain": "Jose John, Velamparambil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "ആലപ്പുഴ ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1996,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "",
-   "verified": false
+   "club": "Alappuzha Town Boat Club",
+   "captain": "Anil Madhavan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "ആലപ്പുഴ ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1997,
    "cat": "chundan",
-   "boat": "Alappat Chundan",
-   "club": "Navajeevan club",
-   "verified": false
+   "boat": "Alappadan Chundan",
+   "club": "Navajeevan Boat Club, Arpookkara",
+   "captain": "K.P. Paul",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ആലപ്പാടൻ ചുണ്ടൻ",
+   "club_ml": "നവജീവൻ ബോട്ട് ക്ലബ്, അർപ്പൂക്കര"
   },
   {
    "year": 1998,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "Pallathuruthi Boat Club",
-   "verified": false
+   "club": "Pallathuruthy Boat Club",
+   "captain": "Dominic Kuzhimattam",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 1999,
    "cat": "chundan",
-   "boat": "Alappat Chundan",
-   "club": "Kumarakam Town Boat Club",
-   "verified": false
+   "boat": "Alappadan Chundan",
+   "club": "Town Boat Club, Kumarakom",
+   "captain": "Sambath Kaniyamparambil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ആലപ്പാടൻ ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2000,
    "cat": "chundan",
    "boat": "Karichal Chundan",
    "club": "Alappuzha Boat Club",
-   "verified": false
+   "captain": "Bency Randu Thacikal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ആലപ്പുഴ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2001,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Friends Boat Club",
-   "verified": false
+   "club": "Friends Boat Club, Chennamkari & Venattukad",
+   "captain": "Tobin Chandy, Kalathilparambil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ഫ്രണ്ട്സ് ബോട്ട് ക്ലബ്, ചെന്നങ്കരി & വെണ്ണാട്ടുകാട്"
   },
   {
    "year": 2002,
    "cat": "chundan",
    "boat": "Vellamkulangara Chundan",
-   "club": "Kumarakam Boat Club",
-   "verified": false
+   "club": "Kumarakom Boat Club",
+   "captain": "Sunny Jacob",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "വെള്ളംകുളങ്ങര ചുണ്ടൻ",
+   "club_ml": "കുമരകം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2003,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Navajeevan Boat Club",
-   "verified": false
+   "club": "Navajeevan Boat Club, Maniyaparampu",
+   "captain": "Thampi Podippara",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "നവജീവൻ ബോട്ട് ക്ലബ്, മണിയപറമ്പ്"
   },
   {
    "year": 2004,
    "cat": "chundan",
    "boat": "Cheruthana Chundan",
-   "club": "Kumarakam Town Boat Club",
-   "verified": false
+   "club": "Kumarakom Town Boat Club",
+   "captain": "Raju Vadakkathu, Kumarakom",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചെറുതന ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2005,
    "cat": "chundan",
    "boat": "Payippad Chundan",
-   "club": "",
-   "verified": false
+   "club": "Kumarakom Town Boat Club",
+   "captain": "Raju Vadakkath",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പായിപ്പാട് ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2006,
    "cat": "chundan",
    "boat": "Payippad Chundan",
-   "club": "",
-   "verified": false
+   "club": "Kumarakom Town Boat Club",
+   "captain": "Raju Vadakkath",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പായിപ്പാട് ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2007,
    "cat": "chundan",
    "boat": "Payippad Chundan",
-   "club": "",
-   "verified": false
+   "club": "Kumarakom Town Boat Club",
+   "captain": "Kunjumon Meluvallil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പായിപ്പാട് ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2008,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "Kollam Jesus Boat Club",
-   "verified": false
+   "club": "Jesus Boat Club, Kollam",
+   "captain": "Jiji Jacob Pollayil, Thottuvathala P.O., Kainakary",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ജീസസ് ബോട്ട് ക്ലബ്, കൊല്ലം"
   },
   {
    "year": 2009,
    "cat": "chundan",
    "boat": "Champakulam Chundan",
-   "club": "",
-   "verified": false
+   "club": "Jesus Boat Club, Kollam",
+   "captain": "Jiji Jacob Pollayil, Thottuvathala P.O., Kainakary",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "ജീസസ് ബോട്ട് ക്ലബ്, കൊല്ലം"
   },
   {
    "year": 2010,
    "cat": "chundan",
    "boat": "Jawahar Thayankari Chundan",
-   "club": "Kumarakam Town Boat Club",
-   "verified": false
+   "club": "Kumarakom Town Boat Club",
+   "captain": "Monapan Charvacheril",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ജവഹർ തായങ്കരി ചുണ്ടൻ",
+   "club_ml": "കുമരകം ടൗൺ ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2011,
    "cat": "chundan",
    "boat": "Karichal Chundan",
    "club": "Freedom Boat Club",
-   "verified": false
+   "verified": false,
+   "src": "Wikipedia",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "ഫ്രീഡം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2012,
    "cat": "chundan",
-   "boat": "Sri Ganesh Chundan",
-   "club": "",
-   "verified": false
+   "boat": "Sri Ganeshan Chundan",
+   "club": "Freedom Boat Club, Kainakary",
+   "captain": "Jiji Jacob Pollayil",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ശ്രീഗണേശൻ ചുണ്ടൻ",
+   "club_ml": "ഫ്രീഡം ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 2013,
    "cat": "chundan",
-   "boat": "Sri Ganesh Chundan",
-   "club": "Harippadu Star Boat Club",
-   "verified": false
+   "boat": "Sri Ganeshan Chundan",
+   "club": "St Francis Boat Club, Harippad",
+   "captain": "Arun Kumar",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ശ്രീഗണേശൻ ചുണ്ടൻ",
+   "club_ml": "സെന്റ് ഫ്രാൻസിസ് ബോട്ട് ക്ലബ്, ഹരിപ്പാട്"
   },
   {
    "year": 2014,
    "cat": "chundan",
-   "boat": "Chambakulam Chundan",
-   "club": "United Boat Club Kainakary",
-   "verified": false
+   "boat": "Champakulam Chundan",
+   "club": "United Boat Club, Kainakary",
+   "captain": "George Thomas",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ചമ്പക്കുളം ചുണ്ടൻ",
+   "club_ml": "യുണൈറ്റഡ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 2015,
    "cat": "chundan",
    "boat": "Jawahar Thayankari Chundan",
-   "club": "Kumarakam Vembanad Boat Club",
-   "verified": false
+   "club": "Vembanad Boat Club",
+   "captain": "Jameskutty Jacob",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ജവഹർ തായങ്കരി ചുണ്ടൻ",
+   "club_ml": "വേമ്പനാട് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2016,
    "cat": "chundan",
    "boat": "Karichal Chundan",
-   "club": "",
-   "verified": false
+   "club": "Vembanad Boat Club",
+   "captain": "Jameskutty Jacob",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ",
+   "club_ml": "വേമ്പനാട് ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2017,
    "cat": "chundan",
    "boat": "Gabriel Chundan",
-   "club": "Thuruthippuram Boat Club",
-   "verified": false
+   "club": "Thuruthipuram Boat Club",
+   "captain": "Oommen Jacob",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "ഗബ്രിയേൽ ചുണ്ടൻ",
+   "club_ml": "തുരുത്തിപ്പുറം ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2018,
    "cat": "chundan",
-   "boat": "Payippadan Chundan",
-   "club": "Pallathuruthi Boat Club",
-   "verified": false
+   "boat": "Payippad Chundan",
+   "club": "Pallathuruthy Boat Club",
+   "captain": "Jameskutty Jacob",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "പായിപ്പാട് ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്"
   },
   {
    "year": 2019,
    "cat": "chundan",
-   "boat": "Nadubhagam Chundan",
-   "club": "",
-   "verified": false
+   "boat": "Nadubhagom Chundan",
+   "club": "Pallathuruthy Boat Club",
+   "captain": "Narayanankutty N. Udayan",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "നടുഭാഗം ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്"
+  },
+  {
+   "year": 2022,
+   "cat": "chundan",
+   "boat": "Mahadevikad Kattil Thekkethil Chundan",
+   "club": "Pallathuruthy Boat Club, Alappuzha",
+   "captain": "Santhosh Chacko",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "മഹാദേവിക്കാട് കാട്ടിൽ തെക്കേതിൽ ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്, ആലപ്പുഴ"
   },
   {
    "year": 2023,
    "cat": "chundan",
    "boat": "Veeyapuram Chundan",
-   "club": "",
-   "verified": false
+   "club": "Pallathuruthy Boat Club, Alappuzha",
+   "captain": "Allen Moonnutaikkal",
+   "verified": true,
+   "src": "nehrutrophy.com",
+   "boat_ml": "വീയപുരം ചുണ്ടൻ",
+   "club_ml": "പള്ളാത്തുരുത്തി ബോട്ട് ക്ലബ്, ആലപ്പുഴ"
   },
   {
    "year": 2024,
    "cat": "chundan",
    "boat": "Karichal Chundan",
    "club": "",
-   "verified": false
+   "verified": false,
+   "src": "Wikipedia",
+   "boat_ml": "കാരിച്ചാൽ ചുണ്ടൻ"
   },
   {
    "year": 2025,
    "cat": "chundan",
    "boat": "Veeyapuram Chundan",
    "club": "Village Boat Club, Kainakary",
-   "verified": false
+   "verified": false,
+   "src": "Wikipedia",
+   "boat_ml": "വീയപുരം ചുണ്ടൻ",
+   "club_ml": "വില്ലേജ് ബോട്ട് ക്ലബ്, കൈനകരി"
   },
   {
    "year": 2026,
    "cat": "chundan",
    "boat": "Aroma-1 Chundan",
    "club": "Aroma Boat Club",
-   "verified": false
+   "verified": false,
+   "src": "Wikipedia",
+   "boat_ml": "ആരോമൽ-1 ചുണ്ടൻ",
+   "club_ml": "ആരോമ ബോട്ട് ക്ലബ്"
   }
- ]
+ ],
+ "note_ml": "1952–2023 ലെ ചുണ്ടൻ വിജയികൾ nehrutrophy.com ലെ പട്ടികയിൽ നിന്നാണ്. 1991, 2011, 2024–2026 എന്നിവ പൊതു പട്ടികകളിൽ നിന്ന് (Wikipedia/വാർത്തകൾ) എടുത്തതാണ് – 'പരിശോധിക്കണം' എന്ന് അടയാളപ്പെടുത്തിയിട്ടുണ്ട്. മറ്റു വിഭാഗങ്ങളുടെ ഡാറ്റ ചേർക്കാനുണ്ട്.",
+ "notHeld_ml": {
+  "2020": "നടന്നില്ല (കോവിഡ്-19)",
+  "2021": "നടന്നില്ല (കോവിഡ്-19)",
+  "1953": "രേഖയില്ല",
+  "1981": "വിജയികളെ പ്രഖ്യാപിച്ചില്ല"
+ }
 }
