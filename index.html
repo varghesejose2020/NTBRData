@@ -1,139 +1,169 @@
 <!doctype html>
-<html lang="en">
+<html lang="ml">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nehru Trophy Winners</title>
-<meta name="description" content="Winners of the Nehru Trophy Boat Race by category: Chundan, Churulan, Vepp, Iruttukuthi and Thekkanodi.">
+<meta name="theme-color" content="#f5efe3">
+<title>നെഹ്‌റു ട്രോഫി വിജയികൾ · Nehru Trophy Winners</title>
+<meta name="description" content="Year-wise winners of the Nehru Trophy Boat Race – chundan, churulan, vepp, iruttukuthi, thekkanodi.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;600;700&family=Playfair+Display:wght@700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Malayalam:wght@400;600;800&family=Noto+Sans+Malayalam:wght@400;600&family=Cormorant+Garamond:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f4f1e8;--surface:#fffdf7;--ink:#10262b;--muted:#5d6f72;--line:#ded8c6;--brand:#0b5d6b;--brand-ink:#fff;--gold:#b7852b;--gold-soft:#f6e9c8;--ring:rgba(11,93,107,.25);--warn:#fff4d6;--warn-ink:#6b4b00}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1c20;--surface:#12292f;--ink:#eaf2f1;--muted:#93aaad;--line:#24434a;--brand:#38b2c3;--brand-ink:#05181c;--gold:#e3b559;--gold-soft:#3a2f14;--ring:rgba(56,178,195,.3);--warn:#3a2f14;--warn-ink:#f3d78a;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#0b1c20;--surface:#12292f;--ink:#eaf2f1;--muted:#93aaad;--line:#24434a;--brand:#38b2c3;--brand-ink:#05181c;--gold:#e3b559;--gold-soft:#3a2f14;--ring:rgba(56,178,195,.3);--warn:#3a2f14;--warn-ink:#f3d78a;color-scheme:dark}
+:root{--bg:#f5efe3;--paper:#fbf7ee;--ink:#2a1d14;--muted:#7a6a58;--line:#e0d3bb;--accent:#8a2f1b;--accent-ink:#fff;--gold:#b0801f;--gold-soft:#f1e2bd;--ring:rgba(138,47,27,.25);--warn:#f6e7bd;--warn-ink:#5e4300;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1c1511;--paper:#261c16;--ink:#f1e7d6;--muted:#b3a38d;--line:#43342a;--accent:#e08a6f;--accent-ink:#1c1511;--gold:#e0b45a;--gold-soft:#41311a;--ring:rgba(224,138,111,.3);--warn:#41311a;--warn-ink:#f0d28a;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#1c1511;--paper:#261c16;--ink:#f1e7d6;--muted:#b3a38d;--line:#43342a;--accent:#e08a6f;--accent-ink:#1c1511;--gold:#e0b45a;--gold-soft:#41311a;--ring:rgba(224,138,111,.3);--warn:#41311a;--warn-ink:#f0d28a;color-scheme:dark}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,'Noto Sans Malayalam',system-ui,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{background:linear-gradient(135deg,#073f49,#0b5d6b 60%,#127b8a);color:#fff;padding:28px 0 22px;position:relative;overflow:hidden}
-header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:repeating-linear-gradient(90deg,#e3b559 0 22px,transparent 22px 34px);opacity:.8}
-header .wrap{display:flex;gap:16px;align-items:flex-start;justify-content:space-between}
-h1{font:800 clamp(26px,5vw,40px)/1.1 'Playfair Display',serif;margin:0 0 6px}
-header p{margin:0;opacity:.9;max-width:60ch}
-#theme{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:7px 14px;font:600 13px inherit;cursor:pointer}
-.tabs{display:flex;gap:8px;overflow-x:auto;padding:16px 0 6px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
-.tab{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--surface);color:var(--muted);padding:8px 16px;border-radius:999px;font:600 14px inherit;cursor:pointer;white-space:nowrap;display:flex;gap:8px;align-items:center}
-.tab:hover{border-color:var(--brand);color:var(--ink)}
-.tab[aria-selected=true]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink);box-shadow:0 6px 16px var(--ring)}
-.tab .n{font-size:11px;background:var(--line);color:var(--ink);border-radius:999px;padding:1px 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Noto Sans Malayalam',Inter,system-ui,sans-serif}
+.serif,h1,h2,.yr,.cnt,.stat b{font-family:'Noto Serif Malayalam','Cormorant Garamond',Georgia,serif}
+.wrap{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-block:10px}
+.brand{font:700 15px 'Noto Serif Malayalam',serif;color:var(--accent);letter-spacing:.02em}
+.ctl{display:flex;gap:8px;align-items:center}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--paper)}
+.lang button{border:0;background:transparent;color:var(--muted);padding:6px 14px;font:600 13px 'Noto Sans Malayalam',Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+#theme{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;width:36px;height:34px;cursor:pointer;font-size:15px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ring);outline-offset:1px}
+.hero{padding:44px 0 18px;text-align:center}
+.eyebrow{color:var(--gold);letter-spacing:.18em;font:600 12px Inter,sans-serif;text-transform:uppercase}
+h1{font-weight:800;font-size:clamp(30px,6vw,52px);line-height:1.2;margin:8px 0 10px}
+.hero p{margin:0 auto;max-width:56ch;color:var(--muted)}
+.orn{height:10px;margin:22px auto 0;max-width:300px;background:repeating-linear-gradient(90deg,var(--gold) 0 16px,transparent 16px 26px);opacity:.7;border-radius:4px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 0 8px;scroll-snap-type:x proximity}
+.tab{flex:0 0 auto;scroll-snap-align:start;border:1px solid var(--line);background:var(--paper);color:var(--muted);padding:7px 16px;border-radius:999px;font:600 14px inherit;cursor:pointer;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.tab:hover{border-color:var(--accent);color:var(--ink)}
+.tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);box-shadow:0 6px 16px var(--ring)}
+.tab .n{font-size:11px;background:var(--line);color:var(--ink);border-radius:999px;padding:0 8px}
 .tab[aria-selected=true] .n{background:rgba(255,255,255,.28);color:inherit}
 .tools{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
-.tools input,.tools select{flex:1 1 220px;min-width:0;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 14px;border-radius:12px;font:inherit}
-.tools input:focus,.tools select:focus,.tab:focus-visible,#theme:focus-visible{outline:3px solid var(--ring);outline-offset:1px}
+.tools input,.tools select{flex:1 1 220px;min-width:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:10px 14px;border-radius:12px;font:inherit}
 .banner{background:var(--warn);color:var(--warn-ink);border-radius:12px;padding:10px 14px;font-size:14px;margin:8px 0}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
-.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.stat b{display:block;font:800 26px 'Playfair Display',serif;color:var(--brand)}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-weight:800;font-size:26px;color:var(--accent);line-height:1.3}
 .stat span{color:var(--muted);font-size:13px}
-h2{font:700 22px 'Playfair Display',serif;margin:26px 0 10px}
+h2{font-weight:700;font-size:22px;margin:28px 0 10px}
 .lb{display:grid;gap:8px}
-.lbr{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.lbr{display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .rk{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-soft);color:var(--gold);font-weight:700}
-.lbr small{display:block;color:var(--muted);font-size:12.5px;overflow-wrap:anywhere}
-.cnt{font:800 22px 'Playfair Display',serif;color:var(--brand)}
+.lbr small{display:block;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+.cnt{font-weight:800;font-size:22px;color:var(--accent)}
 .bar{height:6px;border-radius:99px;background:var(--line);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
 .tl{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:78px 1fr;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 16px;align-items:start}
-.yr{font:800 24px 'Playfair Display',serif;color:var(--gold)}
-.boat{font-weight:700}
-.club{color:var(--muted);font-size:14px;overflow-wrap:anywhere}
-.note{font-size:12.5px;color:var(--warn-ink);background:var(--warn);border-radius:8px;padding:3px 8px;display:inline-block;margin-top:4px}
-.pl{font-size:13.5px;color:var(--muted);margin-top:4px}
-.nh{opacity:.75;background:transparent;border-style:dashed}
+.row{display:grid;grid-template-columns:86px 1fr;gap:14px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:12px 16px;align-items:start}
+.yr{font-weight:800;font-size:24px;color:var(--gold);line-height:1.3}
+.boat{font:700 18px/1.4 'Noto Serif Malayalam',serif}
+.club{color:var(--muted);font-size:14.5px;overflow-wrap:anywhere}
+.cap{font-size:14px;margin-top:2px;overflow-wrap:anywhere}.cap i{font-style:normal;color:var(--muted)}
+.note{font-size:12.5px;color:var(--warn-ink);background:var(--warn);border-radius:8px;padding:2px 8px;display:inline-block;margin-top:5px}
+.nh{opacity:.75;background:transparent;border-style:dashed;border-left-style:dashed}
 .nh .yr{color:var(--muted)}
-.empty{text-align:center;padding:40px 16px;background:var(--surface);border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
+.empty{text-align:center;padding:40px 16px;background:var(--paper);border:1px dashed var(--line);border-radius:14px;color:var(--muted)}
 .empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:6px}
 .gaps{font-size:13.5px;color:var(--muted);margin-top:10px}
-footer{color:var(--muted);font-size:13px;padding:30px 0 40px}
-@media (max-width:520px){.row{grid-template-columns:1fr;gap:2px}.yr{font-size:22px}}
+footer{color:var(--muted);font-size:13px;padding:30px 0 44px;border-top:1px solid var(--line);margin-top:30px}
+@media (max-width:520px){.row{grid-template-columns:1fr;gap:0}.yr{font-size:22px}.brand{display:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div>
-  <h1>Nehru Trophy Winners</h1>
-  <p>നെഹ്‌റു ട്രോഫി വള്ളംകളി – ചുണ്ടൻ, ചുരുളൻ, വെപ്പ്, ഇരുട്ടുകുത്തി, തെക്കനോടി വിഭാഗങ്ങളിലെ ജേതാക്കൾ</p></div>
-  <button id="theme" type="button" aria-label="Toggle light and dark theme">Theme</button></div></header>
+<div class="top"><div class="wrap">
+  <span class="brand" data-i="brand"></span>
+  <div class="ctl">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-l="ml" aria-pressed="true">മലയാളം</button><button type="button" data-l="en" aria-pressed="false">English</button></div>
+    <button id="theme" type="button" aria-label="Toggle theme">◐</button>
+  </div>
+</div></div>
+<header class="hero wrap">
+  <div class="eyebrow" data-i="eyebrow"></div>
+  <h1 data-i="title"></h1>
+  <p data-i="sub"></p>
+  <div class="orn"></div>
+</header>
 <main class="wrap">
-  <div class="tabs" id="tabs" role="tablist" aria-label="Categories"></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
   <div class="banner" id="note" hidden></div>
   <div id="stats" class="stats"></div>
   <div class="tools">
-    <input id="q" type="search" placeholder="Search boat, club or year…" aria-label="Search winners">
-    <select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+    <input id="q" type="search">
+    <select id="sort"><option value="new"></option><option value="old"></option></select>
   </div>
   <div id="view"></div>
 </main>
-<footer class="wrap">Data is maintained in <code>winners.json</code>. Entries marked “to verify” are not yet confirmed against official records. · <span id="upd"></span></footer>
+<footer class="wrap"><span data-i="foot"></span> · <span id="upd"></span></footer>
 
 <script>
 'use strict';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let D={categories:[],entries:[],notHeld:{},aliases:{}},cat='chundan';
-/* theme */
+const T={
+ ml:{brand:'നെഹ്‌റു ട്രോഫി വള്ളംകളി',eyebrow:'പുന്നമടക്കായൽ · ആലപ്പുഴ',title:'നെഹ്‌റു ട്രോഫി വിജയികൾ',
+  sub:'ചുണ്ടൻ, ചുരുളൻ, വെപ്പ്, ഇരുട്ടുകുത്തി, തെക്കനോടി വിഭാഗങ്ങളിലെ വർഷം തിരിച്ചുള്ള വിജയികൾ.',
+  search:'വള്ളം, ക്ലബ്, ക്യാപ്റ്റൻ, വർഷം തിരയുക…',new:'പുതിയത് ആദ്യം',old:'പഴയത് ആദ്യം',
+  titles:'വിജയങ്ങൾ',years:'വർഷങ്ങൾ',boats:'വ്യത്യസ്ത വള്ളങ്ങൾ',most:'കൂടുതൽ വിജയം',top:'ഏറ്റവും വിജയിച്ച വള്ളങ്ങൾ',yby:'വർഷം തോറും',
+  captain:'ക്യാപ്റ്റൻ',verify:'പരിശോധിക്കണം',noyet:'ഈ വിഭാഗത്തിലെ വിജയികളുടെ പട്ടിക ഇതുവരെ ചേർത്തിട്ടില്ല.',nomatch:'തിരച്ചിലിന് പൊരുത്തമില്ല.',
+  norec:'രേഖയില്ലാത്ത വർഷങ്ങൾ',wins:'തവണ',foot:'ഡാറ്റ winners.json ൽ സൂക്ഷിച്ചിരിക്കുന്നു. “പരിശോധിക്കണം” എന്ന് അടയാളപ്പെടുത്തിയവ ഔദ്യോഗിക രേഖയുമായി ഇനിയും ഒത്തുനോക്കിയിട്ടില്ല.',upd:'പുതുക്കിയത്',err:'winners.json ലോഡ് ചെയ്യാനായില്ല'},
+ en:{brand:'Nehru Trophy Boat Race',eyebrow:'Punnamada Lake · Alappuzha',title:'Nehru Trophy Winners',
+  sub:'Year-wise winners across chundan, churulan, vepp, iruttukuthi and thekkanodi categories.',
+  search:'Search boat, club, captain or year…',new:'Newest first',old:'Oldest first',
+  titles:'Titles listed',years:'Years covered',boats:'Different boats',most:'Most wins',top:'Most successful boats',yby:'Year by year',
+  captain:'Captain',verify:'to verify',noyet:'The winners list for this category has not been added yet.',nomatch:'No winners match your search.',
+  norec:'No record for',wins:'wins',foot:'Data is kept in winners.json. Entries marked “to verify” are not yet cross-checked against official records.',upd:'Updated',err:'Could not load winners.json'}};
+let D={categories:[],entries:[],notHeld:{}},cat='chundan',lang='ml';
+try{lang=localStorage.getItem('nt-lang')||'ml'}catch(e){}
+const t=k=>T[lang][k];
+const L=(o,k)=>(lang==='ml'&&o[k+'_ml'])||o[k]||'';
 const root=document.documentElement;
-try{const t=localStorage.getItem('nt-theme');if(t)root.dataset.theme=t}catch(e){}
+try{const x=localStorage.getItem('nt-theme');if(x)root.dataset.theme=x}catch(e){}
 $('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
   root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('nt-theme',root.dataset.theme)}catch(e){}};
-/* boat identity (merges spelling variants such as Kavaalam / Kavalam) */
-function boatKey(b){let k=String(b||'').toLowerCase().replace(/chundan|churulan/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim();
-  k=k.split(' ').map(w=>D.aliases[w]||w).join(' ');return k}
-function boatName(b){return String(b||'').replace(/\s*(chundan|churulan)\s*$/i,'').trim()||b}
+function boatKey(b){return String(b||'').toLowerCase().replace(/chundan|churulan/g,'').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()}
+const bname=e=>String(L(e,'boat')).replace(/\s*(chundan|churulan|ചുണ്ടൻ|ചുരുളൻ)\s*$/i,'').trim()||L(e,'boat');
 const inCat=()=>D.entries.filter(e=>e.cat===cat);
-function tabs(){
-  $('#tabs').innerHTML=D.categories.map(c=>{const n=D.entries.filter(e=>e.cat===c.id).length;
-    return `<button class="tab" role="tab" type="button" data-cat="${esc(c.id)}" aria-selected="${c.id===cat}">${esc(c.ml)}<span class="n">${n||'–'}</span></button>`}).join('');
-}
-function leaderboard(list){
-  const m=new Map();
-  list.forEach(e=>{const k=boatKey(e.boat);let g=m.get(k);if(!g){g={name:boatName(e.boat),clubs:new Set(),years:[]};m.set(k,g)}
-    g.years.push(e.year);if(e.club)g.clubs.add(e.club)});
-  return [...m.values()].sort((a,b)=>b.years.length-a.years.length||Math.min(...a.years)-Math.min(...b.years));
-}
+function setLang(l){lang=l;try{localStorage.setItem('nt-lang',l)}catch(e){}
+  root.lang=l;document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  document.querySelectorAll('[data-i]').forEach(n=>n.textContent=t(n.dataset.i));
+  $('#q').placeholder=t('search');$('#sort').options[0].text=t('new');$('#sort').options[1].text=t('old');
+  document.title=l==='ml'?'നെഹ്‌റു ട്രോഫി വിജയികൾ':'Nehru Trophy Winners';
+  $('#upd').textContent=D.updated?t('upd')+' '+D.updated:'';render()}
+function tabs(){$('#tabs').innerHTML=D.categories.map(c=>{const n=D.entries.filter(e=>e.cat===c.id).length;
+  return `<button class="tab" role="tab" type="button" data-cat="${esc(c.id)}" aria-selected="${c.id===cat}">${esc(lang==='ml'?c.ml:c.en)}<span class="n">${n||'–'}</span></button>`}).join('')}
+function leaderboard(list){const m=new Map();
+  list.forEach(e=>{const k=boatKey(e.boat);let g=m.get(k);if(!g){g={name:bname(e),clubs:new Set(),years:[]};m.set(k,g)}
+    g.years.push(e.year);if(e.club)g.clubs.add(L(e,'club'))});
+  return [...m.values()].sort((a,b)=>b.years.length-a.years.length||Math.min(...a.years)-Math.min(...b.years))}
 function render(){
+  if(!D.categories.length)return;
   tabs();
   const c=D.categories.find(x=>x.id===cat),all=inCat(),q=$('#q').value.trim().toLowerCase(),so=$('#sort').value;
   $('#stats').innerHTML='';$('#note').hidden=true;
-  if(!all.length){
-    $('#view').innerHTML=`<div class="empty"><b>${esc(c.ml)} · ${esc(c.en)}</b>The winners list for this category has not been added yet.<br>Add rows with <code>"cat": "${esc(c.id)}"</code> to <code>winners.json</code> and they will appear here.</div>`;return;
-  }
-  if(all.some(e=>e.verified===false)){$('#note').hidden=false;$('#note').textContent=D.note||''}
-  const lb=leaderboard(all),yrs=all.map(e=>e.year),
-    stats=[[all.length,'Titles listed'],[Math.min(...yrs)+'–'+Math.max(...yrs),'Years covered'],[lb.length,'Different boats'],[lb[0].name+' ('+lb[0].years.length+')','Most wins']];
+  if(!all.length){$('#view').innerHTML=`<div class="empty"><b>${esc(c.ml)} · ${esc(c.en)}</b>${t('noyet')}</div>`;return}
+  const nt=lang==='ml'?(D.note_ml||D.note):D.note;
+  if(all.some(e=>e.verified===false)){$('#note').hidden=false;$('#note').textContent=nt||''}
+  const lb=leaderboard(all),yrs=all.map(e=>e.year),mn=Math.min(...yrs),mx0=Math.max(...yrs),
+   stats=[[all.length,t('titles')],[mn+'–'+mx0,t('years')],[lb.length,t('boats')],[lb[0].name+' ('+lb[0].years.length+')',t('most')]];
   $('#stats').innerHTML=stats.map(([v,k])=>`<div class="stat"><b style="font-size:${String(v).length>12?'17px':'26px'}">${esc(v)}</b><span>${k}</span></div>`).join('');
-  const L=all.filter(e=>!q||[e.year,e.boat,e.club,e.second,e.third].join(' ').toLowerCase().includes(q))
-     .sort((a,b)=>so==='old'?a.year-b.year:b.year-a.year);
-  const top=lb.slice(0,8),mx=top[0].years.length;
-  /* years with no entry and not recorded as "not held" */
-  const have=new Set(yrs),gaps=[];for(let y=Math.min(...yrs);y<=Math.max(...yrs);y++)if(!have.has(y)&&!D.notHeld[y])gaps.push(y);
-  const nh=Object.entries(D.notHeld).filter(([y])=>y>=Math.min(...yrs)&&y<=Math.max(...yrs)).map(([y,t])=>({year:+y,t}));
-  const rows=L.map(e=>({y:e.year,h:`<div class="row"><div class="yr">${e.year}</div><div><div class="boat">${esc(e.boat)}</div>
-    ${e.club?`<div class="club">${esc(e.club)}</div>`:''}
-    ${e.second||e.third?`<div class="pl">${e.second?'2nd: '+esc(e.second):''}${e.second&&e.third?' · ':''}${e.third?'3rd: '+esc(e.third):''}</div>`:''}
-    ${e.note?`<span class="note">${esc(e.note)}</span>`:''}${e.verified===false&&!e.note?'<span class="note">to verify</span>':''}</div></div>`}));
-  if(!q)nh.forEach(x=>rows.push({y:x.year,h:`<div class="row nh"><div class="yr">${x.year}</div><div class="club">${esc(x.t)}</div></div>`}));
+  const hit=all.filter(e=>!q||[e.year,e.boat,e.boat_ml,e.club,e.club_ml,e.captain].join(' ').toLowerCase().includes(q));
+  const nhm=lang==='ml'?(D.notHeld_ml||D.notHeld):D.notHeld;
+  const have=new Set(yrs);
+  const rows=hit.map(e=>({y:e.year,h:`<div class="row"><div class="yr">${e.year}</div><div><div class="boat">${esc(L(e,'boat'))}</div>
+    ${e.club?`<div class="club">${esc(L(e,'club'))}</div>`:''}
+    ${e.captain?`<div class="cap"><i>${t('captain')}:</i> ${esc(e.captain)}</div>`:''}
+    ${e.verified===false?`<span class="note">${t('verify')}</span>`:''}</div></div>`}));
+  if(!q)Object.entries(nhm).filter(([y])=>+y>=mn&&+y<=mx0&&!have.has(+y)).forEach(([y,x])=>rows.push({y:+y,h:`<div class="row nh"><div class="yr">${y}</div><div class="club">${esc(x)}</div></div>`}));
   rows.sort((a,b)=>so==='old'?a.y-b.y:b.y-a.y);
-  $('#view').innerHTML=`<h2>Most successful boats</h2><div class="lb">${top.map((g,i)=>`<div class="lbr"><div class="rk">${i+1}</div><div><b>${esc(g.name)}</b>
-    <small>${esc([...g.clubs].slice(0,3).join(' · '))}${g.clubs.size?' · ':''}${g.years.sort((a,b)=>a-b).join(', ')}</small><div class="bar"><i style="width:${g.years.length/mx*100}%"></i></div></div><div class="cnt">${g.years.length}</div></div>`).join('')}</div>
-    <h2>Year by year</h2>${rows.length?`<div class="tl">${rows.map(r=>r.h).join('')}</div>`:'<div class="empty">No winners match your search.</div>'}
-    ${gaps.length&&!q?`<p class="gaps">No record yet for: ${gaps.join(', ')}</p>`:''}`;
+  const top=lb.slice(0,8),mx=top[0].years.length;
+  $('#view').innerHTML=`<h2>${t('top')}</h2><div class="lb">${top.map((g,i)=>`<div class="lbr"><div class="rk">${i+1}</div><div><b class="serif">${esc(g.name)}</b>
+    <small>${esc([...g.clubs].slice(0,2).join(' · '))}${g.clubs.size?' · ':''}${g.years.sort((a,b)=>a-b).join(', ')}</small><div class="bar"><i style="width:${g.years.length/mx*100}%"></i></div></div><div class="cnt">${g.years.length}<small style="display:inline;font-size:12px;font-family:inherit;font-weight:400"> ${t('wins')}</small></div></div>`).join('')}</div>
+    <h2>${t('yby')}</h2>${rows.length?`<div class="tl">${rows.map(r=>r.h).join('')}</div>`:`<div class="empty">${t('nomatch')}</div>`}`;
 }
-document.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b){cat=b.dataset.cat;history.replaceState(null,'','#'+cat);$('#q').value='';render();b.scrollIntoView({inline:'center',block:'nearest'})}});
-$('#tabs').addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const ids=D.categories.map(c=>c.id),i=ids.indexOf(cat),
-  n=ids[(i+(e.key==='ArrowRight'?1:ids.length-1))%ids.length];cat=n;history.replaceState(null,'','#'+n);render();document.querySelector(`.tab[data-cat="${n}"]`).focus()});
+document.addEventListener('click',e=>{const l=e.target.closest('[data-l]');if(l){setLang(l.dataset.l);return}
+  const b=e.target.closest('.tab');if(b){cat=b.dataset.cat;history.replaceState(null,'','#'+cat);$('#q').value='';render();document.querySelector('.tab[aria-selected=true]')?.scrollIntoView({inline:'center',block:'nearest'})}});
 let tm;$('#q').oninput=()=>{clearTimeout(tm);tm=setTimeout(render,120)};$('#sort').onchange=render;
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(D.categories.some(c=>c.id===h)){cat=h;render()}});
-fetch('winners.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;const h=location.hash.slice(1);if(D.categories.some(c=>c.id===h))cat=h;
-  $('#upd').textContent='Updated '+(D.updated||'');render()}).catch(()=>{$('#view').innerHTML='<div class="empty"><b>Could not load winners.json</b>If you opened this file directly from your computer, publish it on GitHub Pages or run a local web server.</div>'});
+setLang(lang);
+fetch('winners.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{D=d;const h=location.hash.slice(1);if(D.categories.some(c=>c.id===h))cat=h;setLang(lang)})
+ .catch(()=>{$('#view').innerHTML=`<div class="empty"><b>${t('err')}</b></div>`});
 </script>
 </body>
 </html>
